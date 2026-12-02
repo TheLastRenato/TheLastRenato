@@ -29,5 +29,5 @@ Desenvolvo projetos de aplicações web, bancos de dados, automação e análise
 
 ## Contato
 
-- [(mailto:renatobrandstorm@gmail.com)
+- (mailto:renatobrandstorm@gmail.com)
 
