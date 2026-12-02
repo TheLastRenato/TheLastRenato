@@ -30,4 +30,5 @@ Desenvolvo projetos de aplicações web, bancos de dados, automação e análise
 ## Contato
 
 - email: renatobrandstorm@gmail.com
+- numero: (11)99967-2908
 
