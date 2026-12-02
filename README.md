@@ -9,7 +9,7 @@ Desenvolvo projetos de aplicações web, bancos de dados, automação e análise
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
 | [Gestão de autoescola](https://github.com/TheLastRenato/gestao-autoescola) | Cadastros, consultas, agendamentos e autenticação | PHP, MySQL, CSS |
-| [Barbearia Norte](https://github.com/TheLastRenato/barbearia-norte) | Protótipo web com agenda simulada e fluxo de reserva em cinco etapas | React, TypeScript, Tailwind CSS |
+| [Agenda de Barbearia](https://github.com/TheLastRenato/agenda-de-barbearia) | Protótipo web com agenda simulada e fluxo de reserva em cinco etapas | React, TypeScript, Tailwind CSS |
 | [PodVision](https://github.com/TheLastRenato/podvision) | Protótipo acadêmico em equipe para análise local de imagens e vídeo | Python, OpenCV, YOLO11, Tkinter |
 | [Landing Page Animada](https://github.com/TheLastRenato/landing-page-animada) | Experimento de interfaces e animações de scroll | React, TypeScript, GSAP |
 | [Monitor EUR/USD](https://github.com/TheLastRenato/monitor-eurusd) | Processamento de séries temporais e identificação de padrões | Python, pandas, REST API |
